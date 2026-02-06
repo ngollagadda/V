@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f6eaea; /* soft pink */
+  overflow: hidden;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* Animated background layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("assets/1.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  animation: zoomLayer 22s ease-in-out infinite alternate;
+
+  z-index: -1;
+}
+
+@keyframes zoomLayer {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* horizontal center */
+  justify-content: center; /* vertical center */
+
+  text-align: center;
+  padding: 0 20px;
+}
+
+
+
+
+h1 {
+  font-size: 48px;
+  animation: glow 1.5s infinite alternate;
+  color: #a37a7a;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+h2 {
+  font-size: 48px;
+  animation: glow 1.5s infinite alternate;
+  color: #a37a7a;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff;
+  }
+  to {
+    text-shadow: 0 0 20px #ff0000;
+  }
+}
+
+p {
+  font-size: 24px;
+  margin: 20px;
+  animation: glow 1.5s infinite alternate;
+  color: #a37a7a;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  animation: zoomOut 18s ease-in-out infinite alternate;
+}
+
+.audio-btn {
+  background: #c94b4b;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.audio-btn:hover {
+  background: #a63a3a;
+  transform: scale(1.05);
+}
+
+
+.btn {
+  background: #e86b6b;
+  color: #ffffff;
+  padding: 15px 30px;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #d85a5a;
+  transform: scale(1.08);
+}
+
+
+.heart {
+  font-size: 60px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+

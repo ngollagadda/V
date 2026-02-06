@@ -1,0 +1,33 @@
+@media (max-width: 768px) {
+    h1 {
+      font-size: 32px;
+    }
+  
+    h2 {
+      font-size: 24px;
+    }
+  
+    p {
+      font-size: 18px;
+    }
+  
+    .floating-area {
+      height: 260px;
+    }
+  
+    .floating-btn {
+      font-size: 16px;
+      padding: 12px 22px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .container {
+      padding: 40px 15px;
+    }
+  
+    audio {
+      width: 100%;
+    }
+  }
+  
